@@ -1,0 +1,9 @@
+{
+  "name": "claude-prompt-explorer",
+  "version": "1.0.0",
+  "scripts": {
+    "fetch": "node scripts/fetch.js",
+    "serve": "npx serve public -p 3333",
+    "dev": "node server.js"
+  }
+}

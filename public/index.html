@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude 指令模板庫</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <!-- ── HOMEPAGE VIEW ─────────────────────── -->
+  <div id="homeView" class="view active">
+
+    <!-- Hero -->
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="hero-badge">✦ Claude 官方指令模板庫</div>
+        <h1 class="hero-title">想讓 AI 幫你做什麼？</h1>
+        <p class="hero-desc">挑一個情境，直接複製指令，貼到 Claude 就能用。<br>不用懂技術，不用寫程式。</p>
+        <div class="hero-steps">
+          <div class="hero-step"><span class="step-badge">1</span> 選情境</div>
+          <div class="hero-step-arrow">→</div>
+          <div class="hero-step"><span class="step-badge">2</span> 填資料（選填）</div>
+          <div class="hero-step-arrow">→</div>
+          <div class="hero-step"><span class="step-badge">3</span> 複製貼上使用</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Search -->
+    <div class="home-search-wrap">
+      <div class="home-search-inner">
+        <span class="home-search-icon">🔍</span>
+        <input class="home-search-input" id="homeSearch" type="text" placeholder="搜尋你想做的事，例如：除錯、寫文件、自動化…">
+      </div>
+    </div>
+
+    <!-- Cards grid -->
+    <div class="cards-container" id="cardsContainer">
+      <!-- Populated by JS -->
+    </div>
+
+    <footer class="site-footer">
+      <div>指令來源：<a href="https://github.com/asgeirtj/system_prompts_leaks" target="_blank">Claude 官方系統提示詞</a></div>
+      <div style="color:var(--text-muted)">此工具協助你快速理解並使用 Claude 的指令模板</div>
+    </footer>
+  </div>
+
+  <!-- ── DETAIL VIEW ──────────────────────── -->
+  <div id="detailView" class="view">
+
+    <div class="detail-nav">
+      <button class="back-btn" id="backBtn">← 返回所有情境</button>
+      <div class="detail-nav-right" id="detailNavRight"></div>
+    </div>
+
+    <div class="detail-hero" id="detailHero"></div>
+
+    <div class="detail-body">
+      <div class="detail-left">
+        <!-- Customizer + sections -->
+        <div id="customizerWrap"></div>
+        <div class="sections-list" id="sectionsList"></div>
+      </div>
+      <div class="detail-right">
+        <div class="toc-card" id="tocCard">
+          <div class="toc-title">📋 指令段落</div>
+          <div class="toc-hint">點選可跳到對應段落</div>
+          <div id="tocList"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
