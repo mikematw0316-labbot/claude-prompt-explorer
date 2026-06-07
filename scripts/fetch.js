@@ -18,7 +18,7 @@ const FILE_META = {
     scenario: '有產品、程式或流程需要寫說明嗎？讓 AI 幫你一鍵產出完整的說明書、使用手冊，不用自己一行一行寫',
     tags: ['文件', '說明書', '自動產出'],
     icon: '📝',
-    group: 'writing'
+    group: 'work'
   },
   // Version-specific configs hidden — not meaningful for general users
   'claude-code-opus-4.8.md': { hidden: true },

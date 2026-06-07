@@ -72,8 +72,7 @@ async function init() {
 
 // ── Home ──────────────────────────────────────────
 const GROUPS = [
-  { key: 'writing',    icon: '📝', title: '文件產出',         desc: '讓 AI 幫你產出說明書、使用手冊、技術規格書' },
-  { key: 'work',       icon: '💼', title: '工作溝通 & 文件', desc: '寫 Email、整理會議記錄、提案、審合約，職場文件一手搞定' },
+  { key: 'work',       icon: '💼', title: '文件 & 工作溝通', desc: '寫 Email、整理會議記錄、提案、審合約、產出說明文件，職場大小事讓 AI 搞定' },
   { key: 'content',    icon: '✨', title: '內容 & 生活',     desc: '寫貼文、文案、標題、行程規劃，日常大小事讓 AI 幫忙' },
   { key: 'analysis',   icon: '📊', title: '資料 & 分析',     desc: '分析數據、做競品比較、找規律，讓資料說話' },
   { key: 'automation', icon: '⚡', title: '自動化，省時間',   desc: '排程、監控、批次處理，重複的事讓 AI 代勞' },

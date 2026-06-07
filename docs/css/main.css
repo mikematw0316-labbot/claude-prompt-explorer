@@ -153,21 +153,30 @@ a:hover { text-decoration: underline; }
 .cards-group-header {
   display: flex;
   align-items: baseline;
-  gap: var(--space-3);
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
   margin-bottom: var(--space-5);
   padding-bottom: var(--space-3);
   border-bottom: 1px solid var(--border-subtle);
 }
 
 .cards-group-title {
-  font-size: var(--text-xl);
+  font-size: var(--text-lg);
   font-weight: 700;
   color: var(--text-primary);
+  white-space: nowrap;
 }
 
 .cards-group-desc {
   font-size: var(--text-sm);
   color: var(--text-muted);
+  flex-basis: 100%;
+  margin-top: -2px;
+}
+
+@media (min-width: 600px) {
+  .cards-group-title { font-size: var(--text-xl); }
+  .cards-group-desc { flex-basis: auto; margin-top: 0; }
 }
 
 .cards-grid {

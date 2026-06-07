@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-06-07T00:38:19.744Z",
+  "fetchedAt": "2026-06-07T01:14:49.350Z",
   "files": [
     {
       "slug": "claude-code-docs-assistant",
@@ -11,7 +11,7 @@
         "自動產出"
       ],
       "icon": "📝",
-      "group": "writing",
+      "group": "work",
       "fileName": "claude-code-docs-assistant.md",
       "sectionCount": 9
     },
