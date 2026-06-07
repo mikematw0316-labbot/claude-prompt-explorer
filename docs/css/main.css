@@ -505,6 +505,8 @@ a:hover { text-decoration: underline; }
 
 .section-body {
   padding: var(--space-5);
+  overflow-x: hidden;
+  min-width: 0;
 }
 
 .section-card.collapsed .section-body { display: none; }
@@ -585,6 +587,9 @@ a:hover { text-decoration: underline; }
   font-size: var(--text-sm);
   line-height: 1.8;
   color: var(--text-secondary);
+  word-break: break-word;
+  overflow-wrap: break-word;
+  min-width: 0;
 }
 
 .prose p { margin-bottom: var(--space-3); }
@@ -603,6 +608,7 @@ a:hover { text-decoration: underline; }
   border-radius: var(--radius-sm);
   padding: 1px 5px;
   color: var(--accent);
+  word-break: break-all;
 }
 
 .prose pre {
@@ -630,7 +636,7 @@ a:hover { text-decoration: underline; }
   margin: var(--space-4) 0;
 }
 
-.prose table { width: 100%; border-collapse: collapse; font-size: var(--text-xs); margin: var(--space-4) 0; }
+.prose table { width: 100%; border-collapse: collapse; font-size: var(--text-xs); margin: var(--space-4) 0; display: block; overflow-x: auto; }
 .prose th, .prose td { padding: var(--space-2) var(--space-3); border: 1px solid var(--border); }
 .prose th { background: var(--surface-raised); color: var(--text-primary); font-weight: 600; }
 
