@@ -28,7 +28,7 @@ function parseSections(markdown) {
     ...s,
     content: s.content.trim(),
     charCount: s.content.length,
-    placeholders: [...new Set([...s.content.matchAll(/\{([a-zA-Z_][a-zA-Z0-9_]*)\}/g)].map(m => m[1]))]
+    placeholders: [...new Set([...s.content.matchAll(/\{([\u4e00-\u9fffa-zA-Z_][\u4e00-\u9fffa-zA-Z0-9_／]*)\}/g)].map(m => m[1]))]
   }));
 }
 

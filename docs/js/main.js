@@ -36,6 +36,8 @@ const WORD_ZH = {
 
 function varLabel(key) {
   if (VAR_META[key]) return VAR_META[key].label;
+  // Chinese key — already readable, return as-is
+  if (/[\u4e00-\u9fff]/.test(key)) return key;
   return key.split('_').map(w => WORD_ZH[w.toLowerCase()] || w).join('');
 }
 
@@ -278,7 +280,7 @@ function renderMd(text) {
   if (!window.marked) return `<pre>${esc(text)}</pre>`;
   marked.setOptions({ breaks: true, gfm: true });
   let html = marked.parse(text);
-  html = html.replace(/\{([a-zA-Z_][a-zA-Z0-9_]*)\}/g,
+  html = html.replace(/\{([\u4e00-\u9fffa-zA-Z_][\u4e00-\u9fffa-zA-Z0-9_／]*)\}/g,
     (_, k) => `<span class="ph-chip" data-key="${k}">{${k}}</span>`);
   return html;
 }
@@ -297,7 +299,7 @@ function refreshChips() {
 }
 
 function applyVals(text) {
-  return text.replace(/\{([a-zA-Z_][a-zA-Z0-9_]*)\}/g,
+  return text.replace(/\{([\u4e00-\u9fffa-zA-Z_][\u4e00-\u9fffa-zA-Z0-9_／]*)\}/g,
     (m, k) => placeholderValues[k] || m);
 }
 
